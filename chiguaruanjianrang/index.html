@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜软件_吃瓜软件下载与推荐_爆料吃瓜社区</title>
+<meta name="description" content="吃瓜软件官网，汇集热门爆料吃瓜社区、吃瓜软件排行与安全下载指南，每日更新娱乐圈与网络热点，理性吃瓜应有尽有。">
+<meta name="keywords" content="吃瓜软件,吃瓜软件下载,爆料吃瓜社区,吃瓜软件推荐,娱乐八卦">
+<meta name="author" content="吃瓜软件">
+<meta property="og:title" content="吃瓜软件_吃瓜软件下载与推荐_爆料吃瓜社区">
+<meta property="og:description" content="吃瓜软件官网，汇集热门爆料吃瓜社区、吃瓜软件排行与安全下载指南，每日更新娱乐圈与网络热点。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.chiguaruanjian.example/">
+<style>
+:root{
+  --primary:#1f7a5c;
+  --primary-dark:#155c44;
+  --primary-soft:#e4f3ed;
+  --accent:#e8794a;
+  --accent-soft:#fdeee6;
+  --ink:#1c2a26;
+  --ink-2:#3d4f49;
+  --ink-3:#6b7d77;
+  --line:#d8e3de;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,42,38,.08);
+  --shadow-lg:0 14px 40px rgba(28,42,38,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--primary);color:#fff;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--ink);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#3aa87e);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,122,92,.32);
+}
+.logo:hover{text-decoration:none;}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.45rem .78rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none;}
+.nav a.active{background:var(--primary);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--primary-soft);border:1px solid var(--line);
+  border-radius:10px;width:44px;height:42px;cursor:pointer;color:var(--primary-dark);
+  font-size:1.2rem;line-height:1;align-items:center;justify-content:center;
+}
+.nav-toggle:hover{background:#d3ece2;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f4534 0%,#1f7a5c 48%,#2f9d76 100%);
+  color:#eaf6f1;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:80%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 span{color:#ffd9a8;}
+.hero-lead{font-size:1.02rem;color:#d5ebe2;margin:0 0 1.7rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.35rem;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,121,74,.36);}
+.btn-primary:hover{background:#d9673a;transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.22);}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9a8;line-height:1.2;}
+.hero-stats div span{font-size:.86rem;color:#c3ded3;}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.25);background:#0c3a2c;
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;}
+
+/* Sections */
+section{padding:3.6rem 0;}
+.section-head{margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--ink);
+  position:relative;padding-left:.85rem;line-height:1.35;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--primary),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-3);max-width:52em;font-size:.98rem;}
+.alt-bg{background:#eef6f3;}
+
+/* Search & filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.8rem;
+}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem;}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.62rem .9rem;
+  font-size:.95rem;background:#fbfdfc;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px var(--primary-soft);}
+.search-box button{
+  border:none;background:var(--primary);color:#fff;border-radius:10px;padding:0 1.1rem;
+  font-weight:600;cursor:pointer;font-size:.93rem;
+}
+.search-box button:hover{background:var(--primary-dark);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+
+/* App cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.app-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.app-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfdcd1;}
+.app-top{display:flex;gap:.85rem;align-items:center;margin-bottom:.9rem;}
+.app-icon{
+  width:56px;height:56px;border-radius:14px;flex:0 0 auto;object-fit:cover;
+  background:var(--primary-soft);
+}
+.app-name{font-size:1.08rem;font-weight:700;margin:0;line-height:1.35;}
+.app-meta{font-size:.82rem;color:var(--ink-3);margin:.15rem 0 0;}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:600;padding:.12rem .55rem;border-radius:999px;
+  background:var(--primary-soft);color:var(--primary-dark);margin-left:.35rem;
+}
+.badge.hot{background:var(--accent-soft);color:#b3542a;}
+.app-card p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem;}
+.app-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem;}
+.tag{font-size:.78rem;color:var(--primary-dark);background:#f0f8f5;border:1px solid #d6ebe3;border-radius:7px;padding:.1rem .5rem;}
+.app-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.9rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b3542a;}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b3542a;font-weight:600;}
+.fav-btn{
+  margin-left:auto;background:none;border:none;cursor:pointer;font-size:1.05rem;color:var(--ink-3);
+  padding:.25rem;line-height:1;transition:transform .18s,color .18s;
+}
+.fav-btn:hover{transform:scale(1.18);color:var(--accent);}
+.fav-btn.on{color:var(--accent);}
+.no-result{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Ranking */
+.rank-list{display:grid;gap:.75rem;counter-reset:rk;}
+.rank-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.85rem 1.1rem;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+}
+.rank-item:hover{transform:translateX(5px);border-color:#bfdcd1;}
+.rank-no{
+  counter-increment:rk;width:34px;height:34px;flex:0 0 auto;border-radius:9px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--primary-soft);color:var(--primary-dark);
+}
+.rank-no::before{content:counter(rk);}
+.rank-item:nth-child(-n+3) .rank-no{background:linear-gradient(135deg,var(--accent),#f2a97f);color:#fff;}
+.rank-body h3{margin:0;font-size:1rem;font-weight:700;}
+.rank-body p{margin:.15rem 0 0;font-size:.87rem;color:var(--ink-3);}
+.rank-score{margin-left:auto;font-weight:800;color:var(--primary-dark);font-size:1.05rem;white-space:nowrap;}
+
+/* Guide / features */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:var(--shadow);display:flex;gap:1rem;
+}
+.feature-ico{
+  width:48px;height:48px;border-radius:12px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:1.3rem;
+}
+.feature h3{margin:.1rem 0 .45rem;font-size:1.06rem;}
+.feature p{margin:0;font-size:.94rem;color:var(--ink-2);}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;}
+.news-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.news-main img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.news-main .news-body{padding:1.4rem;}
+.news-main h3{margin:.2rem 0 .6rem;font-size:1.25rem;}
+.news-main p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem;}
+.news-side{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#bfdcd1;transform:translateY(-3px);}
+.news-item h3{margin:0 0 .35rem;font-size:.98rem;}
+.news-item p{margin:0;font-size:.87rem;color:var(--ink-3);}
+.date{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.3px;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:920px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:.7rem;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .plus{
+  margin-left:auto;width:26px;height:26px;flex:0 0 auto;border-radius:7px;background:var(--primary-soft);
+  color:var(--primary-dark);display:grid;place-items:center;font-weight:700;transition:transform .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--primary);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#12473a,#1f7a5c);color:#eaf6f1;border-radius:20px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.35rem,2.6vw,1.8rem);color:#fff;}
+.cta p{margin:0 auto 1.6rem;max-width:44em;color:#cfe7dd;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:200;
+  background:#12382d;color:#eaf6f1;padding:.7rem 1.25rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,40,33,.55);z-index:180;display:grid;place-items:center;
+  padding:1.2rem;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal-mask.show{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(14px);transition:transform .28s;
+  max-height:88vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin:0 0 .7rem;font-size:1.2rem;}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin:.8rem 0 .35rem;color:var(--ink-2);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.94rem;
+  font-family:inherit;background:#fbfdfc;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px var(--primary-soft);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.3rem;flex-wrap:wrap;}
+.btn-sm{padding:.55rem 1.05rem;font-size:.9rem;border-radius:10px;}
+.btn-plain{background:#eef3f1;color:var(--ink-2);border:1px solid var(--line);}
+.btn-plain:hover{background:#e2eae7;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:20px;z-index:120;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 8px 22px rgba(31,122,92,.4);opacity:0;pointer-events:none;transition:all .28s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+
+/* Footer */
+.site-footer{background:#0f332a;color:#b9d5cb;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#9fc3b7;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer ul a{color:#b9d5cb;font-size:.9rem;}
+.site-footer ul a:hover{color:#ffd9a8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8fb5a8;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{max-width:560px;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:0 12px 26px rgba(28,42,38,.12);
+    max-height:0;overflow:hidden;opacity:0;visibility:hidden;transition:max-height .3s,opacity .25s,visibility .25s;
+  }
+  .nav.open{max-height:420px;opacity:1;visibility:visible;}
+  .nav a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .hero{padding:2.8rem 0 3.2rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .rank-score{margin-left:.5rem;}
+  .news-main .news-body{padding:1.1rem;}
+  .cta{padding:2rem 1.2rem;}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1.1rem;}
+  .logo{font-size:1.1rem;}
+  .logo-mark{width:34px;height:34px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">瓜</span>
+      <span>吃瓜软件</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#apps">热门推荐</a>
+      <a href="#rank">下载排行</a>
+      <a href="#guide">挑选指南</a>
+      <a href="#news">吃瓜资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>吃瓜软件，让每一次<strong>爆料吃瓜</strong>都更<span>安心</span></h1>
+        <p class="hero-lead">
+          吃瓜软件官方站专注整理爆料吃瓜社区与吃瓜软件推荐榜单，覆盖安全下载、版本评测与使用技巧，帮助你快速了解哪些吃瓜软件值得用、如何避开套路与广告。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apps">查看热门吃瓜软件</a>
+          <a class="btn btn-ghost" href="#guide">了解挑选指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>已收录吃瓜软件</span></div>
+          <div><strong>32</strong><span>持续评测的爆料社区</span></div>
+          <div><strong>2026</strong><span>每日更新吃瓜资讯</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=900&q=80"
+             alt="用户在手机上浏览吃瓜软件中的热门爆料内容" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>热门吃瓜软件推荐</h2>
+        <p>依据内容质量、更新频率、广告体验与下载安全性综合评估，以下吃瓜软件榜单每周复核一次。搜索或点击标签可快速筛选出你关心的吃瓜软件。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索吃瓜软件名称、标签或特点" aria-label="搜索吃瓜软件">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="标签筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="娱乐">娱乐</button>
+          <button class="chip" data-cat="社区">社区</button>
+          <button class="chip" data-cat="轻量">轻量</button>
+          <button class="chip" data-cat="安全">安全</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="app-card" data-cat="娱乐 社区" data-name="瓜田日报 娱乐爆料">
+          <div class="app-top">
+            <img class="app-icon" src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=160&q=70" alt="瓜田日报吃瓜软件图标与界面预览" width="160" height="160" loading="lazy">
+            <div>
+              <h3 class="app-name">瓜田日报 <span class="badge hot">热门</span></h3>
+              <p class="app-meta">综合爆料 · 每日 8 点更新</p>
+            </div>
+          </div>
+          <p>以时间线方式呈现爆料吃瓜动态，来源标注清晰，支持按热度与可信度排序，适合习惯快速浏览的吃瓜用户。</p>
+          <div class="app-tags"><span class="tag">娱乐</span><span class="tag">社区</span><span class="tag">时间线</span></div>
+          <div class="app-foot">
+            <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">1284</span></button>
+            <button class="fav-btn" type="button" aria-label="收藏瓜田日报" aria-pressed="false">☆</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="社区" data-name="瓜友圈 爆料社区">
+          <div class="app-top">
+            <img class="app-icon" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=160&q=70" alt="瓜友圈爆料吃瓜社区应用图标" width="160" height="160" loading="lazy">
+            <div>
+              <h3 class="app-name">瓜友圈 <span class="badge">口碑好</span></h3>
+              <p class="app-meta">爆料吃瓜社区 · 话题分区</p>
+            </div>
+          </div>
+          <p>主打话题讨论与线索求证，评论区氛围相对理性，社区规则明确，对新手吃瓜软件用户较友好。</p>
+          <div class="app-tags"><span class="tag">社区</span><span class="tag">讨论</span><span class="tag">求证</span></div>
+          <div class="app-foot">
+            <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">962</span></button>
+            <button class="fav-btn" type="button" aria-label="收藏瓜友圈" aria-pressed="false">☆</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="轻量 安全" data-name="轻瓜 极速版">
+          <div class="app-top">
+            <img class="app-icon" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=160&q=70" alt="轻瓜极速版吃瓜软件安装包精简界面" width="160" height="160" loading="lazy">
+            <div>
+              <h3 class="app-name">轻瓜 <span class="badge">轻量</span></h3>
+              <p class="app-meta">精简安装 · 低内存占用</p>
+            </div>
+          </div>
+          <p>安装包体积小，后台驻留低，适合旧手机使用；内置广告开关与青少年模式，兼顾流畅与安全。</p>
+          <div class="app-tags"><span class="tag">轻量</span><span class="tag">极速</span><span class="tag">安全</span></div>
+          <div class="app-foot">
+            <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">715</span></button>
+            <button class="fav-btn" type="button" aria-label="收藏轻瓜" aria-pressed="false">☆</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="安全 娱乐" data-name="吃瓜清单 资讯聚合">
+          <div class="app-top">
+            <img class="app-icon" src="https://images.unsplash.com/photo-1504607798333-1a99b269c33f?auto=format&fit=crop&w=160&q=70" alt="吃瓜清单资讯聚合吃瓜软件界面截图" width="160" height="160" loading="lazy">
+            <div>
+              <h3 class="app-name">吃瓜清单 <span class="badge hot">精选</span></h3>
+              <p class="app-meta">资讯聚合 · 编辑精选</p>
+            </div>
+          </div>
+          <p>由编辑团队每日挑出值得看的爆料条目，压缩重复信息，适合只想了解关键经过、不愿被刷屏打扰的用户。</p>
+          <div class="app-tags"><span class="tag">娱乐</span><span class="tag">精选</span><span class="tag">聚合</span></div>
+          <div class="app-foot">
+            <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">1103</span></button>
+            <button class="fav-btn" type="button" aria-label="收藏吃瓜清单" aria-pressed="false">☆</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="社区 娱乐" data-name="深夜瓜铺 夜猫子专区">
+          <div class="app-top">
+            <img class="app-icon" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=160&q=70" alt="深夜瓜铺夜猫子专区吃瓜软件深色模式" width="160" height="160" loading="lazy">
+            <div>
+              <h3 class="app-name">深夜瓜铺 <span class="badge">深色模式</span></h3>
+              <p class="app-meta">夜间护眼 · 话题连载</p>
+            </div>
+          </div>
+          <p>深色界面配合字号调节，长时间浏览不刺眼；对长贴爆料提供目录跳转，适合追更型吃瓜用户。</p>
+          <div class="app-tags"><span class="tag">社区</span><span class="tag">夜间</span><span class="tag">连载</span></div>
+          <div class="app-foot">
+            <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">648</span></button>
+            <button class="fav-btn" type="button" aria-label="收藏深夜瓜铺" aria-pressed="false">☆</button>
+          </div>
+        </article>
+
+        <article class="app-card" data-cat="轻量 社区" data-name="瓜籽 兴趣小组">
+          <div class="app-top">
+            <img class="app-icon" src="https://images.unsplash.com/photo-1517341720441-4a2ff6e6d5b8?auto=format&fit=crop&w=160&q=70" alt="瓜籽兴趣小组吃瓜软件话题标签页面" width="160" height="160" loading="lazy">
+            <div>
+              <h3 class="app-name">瓜籽 <span class="badge">兴趣</span></h3>
+              <p class="app-meta">兴趣小组 · 标签订阅</p>
+            </div>
+          </div>
+          <p>按兴趣标签订阅内容，只推送你关注的美食八卦、影视幕后与行业动态，减少无关信息干扰。</p>
+          <div class="app-tags"><span class="tag">轻量</span><span class="tag">订阅</span><span class="tag">兴趣</span></div>
+          <div class="app-foot">
+            <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">534</span></button>
+            <button class="fav-btn" type="button" aria-label="收藏瓜籽" aria-pressed="false">☆</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>吃瓜软件下载排行</h2>
+        <p>排行依据近 30 日的下载活跃度、内容更新频次与用户留存综合计算，仅作选择参考，不构成任何强制推荐。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-no" aria-hidden="true"></span>
+          <div class="rank-body">
+            <h3>瓜田日报</h3>
+            <p>更新最快、来源标注最清晰的娱乐爆料类吃瓜软件</p>
+          </div>
+          <span class="rank-score">9.6</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no" aria-hidden="true"></span>
+          <div class="rank-body">
+            <h3>吃瓜清单</h3>
+            <p>编辑精选模式，信息密度高、无效刷屏少</p>
+          </div>
+          <span class="rank-score">9.4</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no" aria-hidden="true"></span>
+          <div class="rank-body">
+            <h3>瓜友圈</h3>
+            <p>爆料吃瓜社区氛围理性，规则执行到位</p>
+          </div>
+          <span class="rank-score">9.2</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no" aria-hidden="true"></span>
+          <div class="rank-body">
+            <h3>轻瓜</h3>
+            <p>极速版体验，老机型友好，广告可控</p>
+          </div>
+          <span class="rank-score">9.0</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no" aria-hidden="true"></span>
+          <div class="rank-body">
+            <h3>深夜瓜铺</h3>
+            <p>深色模式与长贴目录，追更体验出色</p>
+          </div>
+          <span class="rank-score">8.8</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>吃瓜软件挑选与使用指南</h2>
+        <p>面对数量众多的吃瓜软件，功能雷同但体验差异明显。以下四个维度可以帮助你判断一款吃瓜软件是否值得长期保留。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">🛡️</div>
+          <div>
+            <h3>下载渠道是否可追溯</h3>
+            <p>优先选择官方站点或可核验签名信息的渠道获取吃瓜软件安装包，避免来路不明的第三方包携带多余插件。安装前留意所需权限，与阅读无关的通讯录、短信权限可以直接拒绝。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">📌</div>
+          <div>
+            <h3>内容来源与更新节奏</h3>
+            <p>优质的爆料吃瓜社区会标注信息来源与发布时间，并对未经核实的内容给出提示。更新频率稳定、旧帖可回查的吃瓜软件，通常比只靠推送轰炸的产品更值得信赖。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">⚙️</div>
+          <div>
+            <h3>交互与性能表现</h3>
+            <p>列表滑动是否流畅、图片是否压缩加载、深色模式与字号调节是否完善，都会影响长时间使用体验。轻量版吃瓜软件在旧机型上往往表现更稳，内存占用也更低。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">🧭</div>
+          <div>
+            <h3>社区规则与内容边界</h3>
+            <p>是否提供举报入口、是否有明确的评论规范、是否限制诱导分享，是判断爆料吃瓜社区质量的直接依据。规则清晰、处理及时的产品，更容易沉淀出可信的讨论氛围。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>吃瓜软件行业资讯</h2>
+        <p>关注吃瓜软件与爆料吃瓜社区的近期动态，了解版本变化、功能更新与用户反馈的集中方向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=80" alt="编辑团队整理吃瓜软件评测数据的工作场景" width="1000" height="563" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026 年 12 月 3 日</span>
+            <h3>吃瓜软件进入“核验优先”阶段，来源标注成为新门槛</h3>
+            <p>近几个月，主流爆料吃瓜社区陆续上线来源标注与时间线回溯功能，用户对“消息从哪来、什么时候发生”的关注度明显上升。部分吃瓜软件开始提供内容可信度提示，对未经交叉验证的爆料作出醒目标记，这在过去较为少见。</p>
+            <p>与此同时，轻量化与广告可控也被更多产品纳入重点优化方向：安装包压缩、后台驻留降低、关闭个性化推送的选项被放置在更显眼的位置。对普通用户而言，选择一款愿意把规则和来源说清楚的吃瓜软件，比追逐所谓“独家猛料”更有价值。</p>
+            <div class="app-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-num">238</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏本文" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+        <div class="news-side">
+          <article class="news-item">
+            <span class="date">2026 年 11 月 26 日</span>
+            <h3>深色模式成吃瓜软件标配</h3>
+            <p>夜间浏览比例上升，多款吃瓜软件将深色主题与字号调节纳入默认设置，减少长时间阅读带来的视觉负担。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026 年 11 月 19 日</span>
+            <h3>青少年模式细化内容分级</h3>
+            <p>爆料吃瓜社区开始对内容进行更细的分级处理，家长可限制使用时段与话题范围，社区自律规则同步更新。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026 年 11 月 11 日</span>
+            <h3>极速版吃瓜软件回潮</h3>
+            <p>低内存占用、精简安装包的产品重新受到关注，旧机型与小存储设备用户的下载比例出现明显回升。</p>
+          </article>
+          <article class="news-item">
+            <span class="date">2026 年 10 月 30 日</span>
+            <h3>话题标签订阅减少信息噪音</h3>
+            <p>按兴趣标签订阅的方式逐渐普及，用户不必被动接受全量推送，只看自己真正关心的吃瓜内容。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于吃瓜软件的常见问题</h2>
+        <p>整理了用户在挑选与使用吃瓜软件时最常提出的疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            吃瓜软件和普通资讯类应用有什么区别？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>吃瓜软件更侧重热点爆料内容的时间线呈现与话题讨论，通常具备爆料线索、评论考据和话题聚合等能力；而普通资讯应用以新闻分类为主。选择时更应关注内容来源是否可追溯，而不是功能数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            怎样判断一款爆料吃瓜社区是否可靠？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>可以先看三点：是否标注信息来源与时间、是否提供举报与纠错入口、是否对未经证实的内容给出提示。能在旧帖中回查原始发布记录、并愿意公开社区规则的产品，可信度通常更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            轻量版吃瓜软件会损失哪些功能？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>轻量版一般会精简高清图集、动态特效与部分推荐算法，保留核心的浏览、评论、收藏与话题订阅。对内存紧张或使用较旧机型的用户来说，轻量版在流畅度与耗电表现上往往更有优势。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            使用吃瓜软件时有哪些需要注意的地方？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>建议关闭不必要的权限，谨慎点击来源不明的跳转链接，对涉及财产的“内部消息”保持警惕。理性的吃瓜软件使用习惯是：把爆料当作线索而非结论，对未经核实的内容不转发、不扩散。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>找到属于你的吃瓜软件</h2>
+        <p>收藏推荐的吃瓜软件，分享给同样关注爆料吃瓜社区的朋友，一起把信息看全、把节奏放稳。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本站</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制站点链接</button>
+          <button class="btn btn-ghost" type="button" id="reportBtn">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于吃瓜软件</h3>
+        <p>吃瓜软件是一个聚焦爆料吃瓜社区与吃瓜软件推荐的资讯站点，提供下载参考、版本评测与使用指南，帮助用户更快找到合适的产品。</p>
+        <p>站内所有评测与排行均基于公开信息整理，仅作为选择参考，请以各吃瓜软件官方信息为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#apps">热门推荐</a></li>
+          <li><a href="#rank">下载排行</a></li>
+          <li><a href="#guide">挑选指南</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#guide">权限与安全建议</a></li>
+          <li><a href="#faq">内容核实方法</a></li>
+          <li><a href="#news">版本更新动态</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吃瓜软件 · 爆料吃瓜社区资讯站</span>
+      <span>理性吃瓜，注意信息来源与个人隐私保护</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>如果发现页面信息有误或吃瓜软件推荐存在偏差，欢迎告诉我们，我们会在核实后尽快处理。</p>
+    <label for="reportType">问题类型</label>
+    <input type="text" id="reportType" placeholder="例如：信息错误 / 链接失效 / 推荐不当">
+    <label for="reportText">详细说明</label>
+    <textarea id="reportText" rows="4" placeholder="请描述你发现的具体问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-sm btn-plain" type="button" id="reportCancel">取消</button>
+      <button class="btn btn-sm btn-primary" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选（搜索 + 标签） */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .app-card'));
+  var grid = document.getElementById('cardGrid');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var catOk = currentCat === 'all' || cat.indexOf(currentCat) > -1;
+      var kwOk = !kw || name.toLowerCase().indexOf(kw) > -1;
+      if(catOk && kwOk){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    var empty = grid.querySelector('.no-result');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'no-result';
+        empty.textContent = '没有找到匹配的吃瓜软件，试试更换关键词或切换标签。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享 / 复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可复制链接发送给好友');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('站点链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('reportMask');
+  function openModal(){ mask.classList.add('show'); mask.setAttribute('aria-hidden','false'); }
+  function closeModal(){ mask.classList.remove('show'); mask.setAttribute('aria-hidden','true'); }
+  document.getElementById('reportBtn').addEventListener('click', openModal);
+  document.getElementById('reportCancel').addEventListener('click', closeModal);
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    var type = document.getElementById('reportType').value.trim();
+    if(!type && !text){
+      showToast('请填写问题类型或详细说明');
+      return;
+    }
+    closeModal();
+    showToast('反馈已提交，感谢你的帮助');
+    document.getElementById('reportType').value = '';
+    document.getElementById('reportText').value = '';
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.chiguaruanjian.example/#website",
+      "url": "https://www.chiguaruanjian.example/",
+      "name": "吃瓜软件",
+      "description": "吃瓜软件官网，汇集热门爆料吃瓜社区、吃瓜软件排行与安全下载指南。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.chiguaruanjian.example/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.chiguaruanjian.example/#organization",
+      "name": "吃瓜软件",
+      "url": "https://www.chiguaruanjian.example/",
+      "description": "专注吃瓜软件评测、爆料吃瓜社区信息整理与下载参考的资讯站点。",
+      "foundingDate": "2026"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.chiguaruanjian.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "吃瓜软件和普通资讯类应用有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "吃瓜软件更侧重热点爆料内容的时间线呈现与话题讨论，通常具备爆料线索、评论考据和话题聚合等能力；普通资讯应用则以新闻分类为主。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎样判断一款爆料吃瓜社区是否可靠？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以看是否标注信息来源与时间、是否提供举报与纠错入口、是否对未经证实的内容给出提示。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "轻量版吃瓜软件会损失哪些功能？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "轻量版一般精简高清图集、动态特效与部分推荐算法，保留浏览、评论、收藏与话题订阅等核心功能。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "使用吃瓜软件时有哪些需要注意的地方？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议关闭不必要权限，谨慎点击来源不明的跳转链接，把爆料当作线索而非结论，对未经核实的内容不转发、不扩散。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
